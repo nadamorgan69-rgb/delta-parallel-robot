@@ -1,0 +1,10 @@
+moveit_setup_assistant_config:
+  urdf:
+    package: my_robot_arm_pkg
+    relative_path: urdf/urdf_moveit.urdf
+  srdf:
+    relative_path: config/urdf_moveit.srdf
+  package_settings:
+    author_name: ahmed
+    author_email: ahmed@todo.todo
+    generated_timestamp: 1766866932
